@@ -1,5 +1,7 @@
 # SERajzGeneralo IV
 
+[Full English documentation](README.en.md) · [Fictional demo scenario](docs/DEMO.en.md)
+
 A Windowsos WinForms alkalmazás Solid Edge modellekből készít műszaki rajzokat. A **4.0.0-rc1** kiadásjelölt lemez-, szelvény- és gyártmányrajzokat kezel. A fő funkciók a natív lépték, a lemez- és szelvényméretezés, a gyártmánykimutatás és gyártmánylista, a táblázatfrissítés, a helyi JSON gyorsítótár, valamint az Excel-, PDF- és DWG-export.
 
 ## Rendszerkövetelmények
