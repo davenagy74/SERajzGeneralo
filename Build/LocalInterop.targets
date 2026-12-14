@@ -1,0 +1,15 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Condition="'$(SolidEdgeInteropDir)' != ''">
+    <COMReference Remove="@(COMReference)" />
+    <_LocalSolidEdgeInterop Include="Constants;Draft;Framework;FrameworkSupport;Geometry;Part" />
+    <Reference Include="@(_LocalSolidEdgeInterop->'$(SolidEdgeInteropDir)\Interop.SolidEdge%(Identity).dll')">
+      <Private>true</Private>
+      <EmbedInteropTypes>false</EmbedInteropTypes>
+    </Reference>
+  </ItemGroup>
+  <Target Name="VerifyLocalSolidEdgeInterop" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(SolidEdgeInteropDir)' == ''" Text="Set SolidEdgeInteropDir to the folder containing the six local Solid Edge 2023 interop DLLs." />
+    <Error Condition="!Exists('$(SolidEdgeInteropDir)\Interop.SolidEdge%(_LocalSolidEdgeInterop.Identity).dll')"
+           Text="Missing Interop.SolidEdge%(_LocalSolidEdgeInterop.Identity).dll in SolidEdgeInteropDir." />
+  </Target>
+</Project>

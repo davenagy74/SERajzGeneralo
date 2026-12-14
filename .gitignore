@@ -1,0 +1,53 @@
+# Visual Studio and build output
+[Bb]in/
+[Oo]bj/
+.vs/
+TestResults/
+packages/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.pdb
+*.log
+*.binlog
+*.dll
+*.exe
+/%OUT%
+
+# Local settings, caches and backups
+.env
+.env.*
+*.local
+*.local.*
+*.cache
+.cache/
+local/
+utolso_sablon.txt
+*_Gyártmánykimutatás.json
+*.zip
+*.bak
+*.backup
+*.7z
+backups/
+.codex/
+.agents/
+.aws/
+*.tmp
+
+# Solid Edge models, templates and generated deliverables
+*.[pP][aA][rR]
+*.[pP][sS][mM]
+*.[aA][sS][mM]
+*.[dD][fF][tT]
+*.[dD][wW][gG]
+*.[pP][dD][fF]
+*.[xX][lL][sS]*
+
+# Local branding; redistribution rights have not been verified
+/SERajzGeneralo/app.ico
+/SERajzGeneralo/se_logo.png
+
+# Archived WinForms experiments outside the compilation list
+/SERajzGeneralo/Form[2-7].*
